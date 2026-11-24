@@ -8,14 +8,14 @@ World of Warcraft: Forever için **Türkçeleştirilmiş eklenti paketi**. WoWTu
 
 | | |
 |---|---|
-| **Paket sürümü** | `2026.11.22` |
-| **Tarih** | 22 Kasım 2026 |
-| **Eklenti sayısı** | 116 |
-| **Türkçeleştirilen eklenti** | 47 |
+| **Paket sürümü** | `2026.11.24` |
+| **Tarih** | 24 Kasım 2026 |
+| **Eklenti sayısı** | 117 |
+| **Türkçeleştirilen eklenti** | 48 |
 
 ## İndir
 
-**[⬇️ WoWTurkceAddons-2026.11.22.zip — Google Drive](https://drive.google.com/file/d/1YC-E-bK6rqFm87OxtbMyUy8e8pArINqA/view?usp=sharing)** (188 MB, tek parça)
+**[⬇️ WoWTurkceAddons-2026.11.24.zip — Google Drive](https://drive.google.com/file/d/1BhzOJ4jLGQTxvL2ob1-IHXl15lWb1Ucu/view?usp=sharing)** (197 MB, tek parça)
 
 > Google Drive büyük dosyalarda "virüs taraması yapılamadı" uyarısı gösterebilir; **Yine de indir** deyin.
 
@@ -34,9 +34,9 @@ World of Warcraft: Forever için **Türkçeleştirilmiş eklenti paketi**. WoWTu
 
 | Eklenti | Sürüm | Türkçe |
 |---|---|---|
-| AbsoluteLeveling | `1.9.7` | ✅ Türkçe |
+| AbsoluteLeveling | `1.9.8` | ✅ Türkçe |
 | AtlasBIStooltips | `1.0.1` | ✅ Türkçe |
-| AtlasLootClassic | `v1.4.7` | ✅ Türkçe |
+| AtlasLootClassic | `v1.4.9` | ✅ Türkçe |
 | AtlasLootClassic_Collections | `Forever 1.60.1` | 🔹 AtlasLootClassic üzerinden Türkçe |
 | AtlasLootClassic_Crafting | `Forever 1.60.1` | 🔹 AtlasLootClassic üzerinden Türkçe |
 | AtlasLootClassic_Data | `Forever 1.60.1` | 🔹 AtlasLootClassic üzerinden Türkçe |
@@ -44,43 +44,43 @@ World of Warcraft: Forever için **Türkçeleştirilmiş eklenti paketi**. WoWTu
 | AtlasLootClassic_Factions | `Forever 1.60.1` | 🔹 AtlasLootClassic üzerinden Türkçe |
 | AtlasLootClassic_Options | `Forever 1.60.1` | 🔹 AtlasLootClassic üzerinden Türkçe |
 | AtlasLootClassic_PvP | `Forever 1.60.1` | 🔹 AtlasLootClassic üzerinden Türkçe |
-| AtlasLootContinued | `12987` | ✅ Türkçe |
-| AtlasLootContinued_BiS | `12987` | 🔹 AtlasLootContinued üzerinden Türkçe |
-| AtlasLootContinued_Collections | `12987` | 🔹 AtlasLootContinued üzerinden Türkçe |
-| AtlasLootContinued_Crafting | `12987` | 🔹 AtlasLootContinued üzerinden Türkçe |
-| AtlasLootContinued_Data | `12987` | 🔹 AtlasLootContinued üzerinden Türkçe |
-| AtlasLootContinued_DungeonsAndRaids | `12987` | 🔹 AtlasLootContinued üzerinden Türkçe |
-| AtlasLootContinued_Factions | `12987` | 🔹 AtlasLootContinued üzerinden Türkçe |
-| AtlasLootContinued_Favourites | `12987` | 🔹 AtlasLootContinued üzerinden Türkçe |
-| AtlasLootContinued_Options | `12987` | 🔹 AtlasLootContinued üzerinden Türkçe |
-| AtlasLootContinued_PvP | `12987` | 🔹 AtlasLootContinued üzerinden Türkçe |
-| AtlasLootContinued_Upgrades | `12987` | 🔹 AtlasLootContinued üzerinden Türkçe |
-| Auctionator | `351` | ✅ Türkçe |
+| AtlasLootContinued | `12997` | ✅ Türkçe |
+| AtlasLootContinued_BiS | `12997` | 🔹 AtlasLootContinued üzerinden Türkçe |
+| AtlasLootContinued_Collections | `12997` | 🔹 AtlasLootContinued üzerinden Türkçe |
+| AtlasLootContinued_Crafting | `12997` | 🔹 AtlasLootContinued üzerinden Türkçe |
+| AtlasLootContinued_Data | `12997` | 🔹 AtlasLootContinued üzerinden Türkçe |
+| AtlasLootContinued_DungeonsAndRaids | `12997` | 🔹 AtlasLootContinued üzerinden Türkçe |
+| AtlasLootContinued_Factions | `12997` | 🔹 AtlasLootContinued üzerinden Türkçe |
+| AtlasLootContinued_Favourites | `12997` | 🔹 AtlasLootContinued üzerinden Türkçe |
+| AtlasLootContinued_Options | `12997` | 🔹 AtlasLootContinued üzerinden Türkçe |
+| AtlasLootContinued_PvP | `12997` | 🔹 AtlasLootContinued üzerinden Türkçe |
+| AtlasLootContinued_Upgrades | `12997` | 🔹 AtlasLootContinued üzerinden Türkçe |
+| Auctionator | `352` | ✅ Türkçe |
 | Baganator | `868` | ✅ Türkçe |
 | Bartender4 | `4.19.2` | ✅ Türkçe |
 | BetterFishing | `66` | ✅ Türkçe |
-| BigWigs | `v428.2` | ✅ Türkçe |
-| BigWigs_Core | `v428.2` | 🔹 BigWigs üzerinden Türkçe |
-| BigWigs_MarchOnQuelDanas | `v428.2` | 🔹 BigWigs üzerinden Türkçe |
-| BigWigs_MidnightLairs | `v428.2` | 🔹 BigWigs üzerinden Türkçe |
-| BigWigs_MidnightWorld | `v428.2` | 🔹 BigWigs üzerinden Türkçe |
-| BigWigs_Options | `v428.2` | ✅ Türkçe |
-| BigWigs_Plugins | `v428.2` | 🔹 BigWigs üzerinden Türkçe |
-| BigWigs_Sporefall | `v428.2` | 🔹 BigWigs üzerinden Türkçe |
-| BigWigs_TheDreamrift | `v428.2` | 🔹 BigWigs üzerinden Türkçe |
-| BigWigs_TheUnbindingOfKithix | `v428.2` | 🔹 BigWigs üzerinden Türkçe |
-| BigWigs_TheVenomousAbyss | `v428.2` | 🔹 BigWigs üzerinden Türkçe |
-| BigWigs_TheVoidspire | `v428.2` | 🔹 BigWigs üzerinden Türkçe |
+| BigWigs | `v428.3` | ✅ Türkçe |
+| BigWigs_Core | `v428.3` | 🔹 BigWigs üzerinden Türkçe |
+| BigWigs_MarchOnQuelDanas | `v428.3` | 🔹 BigWigs üzerinden Türkçe |
+| BigWigs_MidnightLairs | `v428.3` | 🔹 BigWigs üzerinden Türkçe |
+| BigWigs_MidnightWorld | `v428.3` | 🔹 BigWigs üzerinden Türkçe |
+| BigWigs_Options | `v428.3` | ✅ Türkçe |
+| BigWigs_Plugins | `v428.3` | 🔹 BigWigs üzerinden Türkçe |
+| BigWigs_Sporefall | `v428.3` | 🔹 BigWigs üzerinden Türkçe |
+| BigWigs_TheDreamrift | `v428.3` | 🔹 BigWigs üzerinden Türkçe |
+| BigWigs_TheUnbindingOfKithix | `v428.3` | 🔹 BigWigs üzerinden Türkçe |
+| BigWigs_TheVenomousAbyss | `v428.3` | 🔹 BigWigs üzerinden Türkçe |
+| BigWigs_TheVoidspire | `v428.3` | 🔹 BigWigs üzerinden Türkçe |
 | Capping | `v12.1.10` | ✅ Türkçe |
 | Capping_Options | `v12.1.10` | ✅ Türkçe |
 | DBM-Brawlers | — | 🔹 DBM-Core üzerinden Türkçe |
 | DBM-Challenges | `r273` | 🔹 DBM-Core üzerinden Türkçe |
-| DBM-Core | `12.1.24` | ✅ Türkçe |
+| DBM-Core | `12.1.25` | ✅ Türkçe |
 | DBM-Delves-Midnight | `r273` | 🔹 DBM-Core üzerinden Türkçe |
 | DBM-Delves-WarWithin | `r273` | 🔹 DBM-Core üzerinden Türkçe |
-| DBM-GUI | `12.1.24` | ✅ Türkçe |
-| DBM-Lairs-Midnight | `12.1.24` | 🔹 DBM-Core üzerinden Türkçe |
-| DBM-Midnight | `12.1.24` | 🔹 DBM-Core üzerinden Türkçe |
+| DBM-GUI | `12.1.25` | ✅ Türkçe |
+| DBM-Lairs-Midnight | `12.1.25` | 🔹 DBM-Core üzerinden Türkçe |
+| DBM-Midnight | `12.1.25` | 🔹 DBM-Core üzerinden Türkçe |
 | DBM-Party-BC | `r273` | 🔹 DBM-Core üzerinden Türkçe |
 | DBM-Party-BfA | — | 🔹 DBM-Core üzerinden Türkçe |
 | DBM-Party-Cataclysm | `r273` | 🔹 DBM-Core üzerinden Türkçe |
@@ -94,8 +94,8 @@ World of Warcraft: Forever için **Türkçeleştirilmiş eklenti paketi**. WoWTu
 | DBM-Party-WarWithin | `r273` | 🔹 DBM-Core üzerinden Türkçe |
 | DBM-Party-WoD | `r273` | 🔹 DBM-Core üzerinden Türkçe |
 | DBM-Party-WotLK | `r273` | 🔹 DBM-Core üzerinden Türkçe |
-| DBM-Raids-Midnight | `12.1.24` | 🔹 DBM-Core üzerinden Türkçe |
-| DBM-StatusBarTimers | `12.1.24` | ✅ Türkçe |
+| DBM-Raids-Midnight | `12.1.25` | 🔹 DBM-Core üzerinden Türkçe |
+| DBM-StatusBarTimers | `12.1.25` | ✅ Türkçe |
 | DBM-VPVEM | `a8e9f0e` | ➖ Veri/ses paketi (çeviri gerekmez) |
 | DBM-WorldEvents | — | ✅ Türkçe |
 | Details | `#Details.20261109.15410.172` | ✅ Türkçe |
@@ -106,10 +106,11 @@ World of Warcraft: Forever için **Türkçeleştirilmiş eklenti paketi**. WoWTu
 | Details_Streamer | — | ✅ Türkçe |
 | Details_TinyThreat | — | ✅ Türkçe |
 | Details_Vanguard | — | ✅ Türkçe |
-| ForeverDungeonJournal | `2.1.3` | ✅ Türkçe |
+| ForeverDungeonJournal | `2.1.5` | ✅ Türkçe |
 | ForeverFishing | `0.9.224` | ✅ Türkçe |
+| LayerSwap | `1.14.49` | ✅ Türkçe |
 | Leatrix_Maps | `1.60.36` | ✅ Türkçe |
-| LittleWigs | `v12.1.23` | 🔹 BigWigs üzerinden Türkçe |
+| LittleWigs | `v12.1.24` | 🔹 BigWigs üzerinden Türkçe |
 | LittleWigs_BattleForAzeroth | — | 🔹 BigWigs üzerinden Türkçe |
 | LittleWigs_BurningCrusade | — | 🔹 BigWigs üzerinden Türkçe |
 | LittleWigs_Cataclysm | — | 🔹 BigWigs üzerinden Türkçe |
@@ -126,10 +127,10 @@ World of Warcraft: Forever için **Türkçeleştirilmiş eklenti paketi**. WoWTu
 | MoveAny | `1.14.25` | ✅ Türkçe |
 | PartiGorev | `1.0.0` | ✅ Türkçe yazıldı |
 | Prat-3.0 | `3.9.117` | ✅ Türkçe |
-| Questie | `12.12.0` | ✅ Türkçe |
-| QuestieDB | `1.1.4` | ➖ Veri/ses paketi (çeviri gerekmez) |
-| QuestieTrace | `1.13.2` | ✅ Türkçe |
-| social_diary | `4.2.4` | ✅ Türkçe |
+| Questie | `12.13.0` | ✅ Türkçe |
+| QuestieDB | `1.1.5` | ➖ Veri/ses paketi (çeviri gerekmez) |
+| QuestieTrace | `1.14.0` | ✅ Türkçe |
+| social_diary | `4.2.5` | ✅ Türkçe |
 | Syndicator | `293` | ✅ Türkçe |
 | TomTom | `v4.4.1-release` | ✅ Türkçe |
 | VuhDo | `3.221` | ✅ Türkçe |
